@@ -16,3 +16,10 @@ Notes
 - BQ2 "branch" = item home branch. BQ1 and BQ4 "branch" = loan branch.
 - Unknown member or item IDs in loans are kept and labelled Unknown.
 - Members who joined during 2025 had less time to borrow (limitation to check).
+
+## Business questions (final wording)
+
+- BQ1: How does borrowing activity vary across branches and time periods, including cross-branch usage?
+- BQ2: Which branches and item categories exhibit high or low inventory utilisation, and where should resource allocation be reviewed?
+- BQ3: How do member engagement, borrowing frequency and preferences vary across demographic and membership segments?
+- BQ4: Which branches, member segments and item categories exhibit the highest overdue rates and potential financial exposure?
