@@ -1,0 +1,8 @@
+data_dir: data
+files:
+  branches: branches.csv
+  members: members.csv
+  items: items.csv
+  loans_h1: loans_2025_H1.csv
+  loans_h2: loans_2025_H2.csv
+cut_off_date: "2026-02-12"
